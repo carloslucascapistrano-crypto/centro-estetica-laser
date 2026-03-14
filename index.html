@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Capistrano Estética Láser - Vigo. Tratamientos faciales, HIFU, mascarilla Hollywood, fisioterapia. Rúa de Zamora 77. Reserva tu cita.">
+  <title>Capistrano Estética Láser | Vigo — Tratamientos y Productos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navegación -->
+  <header class="header" id="header">
+    <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="imagenes/logo-capistrano.png" alt="Capistrano Estética Láser" class="nav-logo-img">
+        <span class="nav-logo-text">Capistrano Estética Láser</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#tratamientos">Tratamientos</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="#instalaciones">Instalaciones</a></li>
+        <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li class="nav-cart-li">
+          <button type="button" class="nav-cart-btn" id="nav-cart-btn" aria-label="Ver carrito">
+            <span class="nav-cart-icon">🛒</span>
+            <span class="nav-cart-count" id="nav-cart-count">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero-slider">
+        <div class="hero-slide active" style="background-image: url('imagenes/galeria-1.png');"></div>
+        <div class="hero-slide" style="background-image: url('imagenes/galeria-2.png');"></div>
+        <div class="hero-slide" style="background-image: url('imagenes/galeria-3.png');"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1>Belleza y bienestar en manos expertas</h1>
+        <p>Tratamientos faciales, corporales y fisioterapéuticos con la última tecnología. En el corazón de Vigo.</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn btn-primary">Reservar cita</a>
+          <a href="#tratamientos" class="btn btn-outline">Ver tratamientos</a>
+        </div>
+      </div>
+      <button class="hero-arrow hero-prev" aria-label="Anterior">‹</button>
+      <button class="hero-arrow hero-next" aria-label="Siguiente">›</button>
+    </section>
+
+    <!-- Redes (inicio): discreto -->
+    <div class="inicio-social">
+      <div class="container">
+        <p class="inicio-social-text">
+          <span class="inicio-social-label">Síguenos en Instagram</span>
+          <a href="https://www.instagram.com/centro_capistrano/" target="_blank" rel="noopener noreferrer" class="inicio-social-link" aria-label="Instagram">@centro_capistrano</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Tratamientos -->
+    <section class="section tratamientos" id="tratamientos">
+      <div class="container">
+        <h2 class="section-title">Nuestros tratamientos</h2>
+        <p class="section-subtitle">Tecnología de vanguardia para resultados visibles y naturales.</p>
+        <div class="tratamientos-grid">
+          <article class="tratamiento-card" data-aos>
+            <div class="tratamiento-img-wrap">
+              <img src="imagenes/tratamiento-hollywood.png" alt="Mascarilla Hollywood" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800';">
+            </div>
+            <div class="tratamiento-content">
+              <h3>Mascarilla Hollywood</h3>
+              <p>Tratamiento estrella que combina limpieza profunda, exfoliación y mascarilla personalizada. Ideal para un cutis radiante y luminoso.</p>
+              <a href="#contacto" class="link-arrow">Solicitar información →</a>
+            </div>
+          </article>
+          <article class="tratamiento-card" data-aos>
+            <div class="tratamiento-img-wrap">
+              <img src="imagenes/tratamiento-hifu.png" alt="HIFU" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800';">
+            </div>
+            <div class="tratamiento-content">
+              <h3>HIFU (Ultrasonidos focalizados)</h3>
+              <p>Lifting sin cirugía. Los ultrasonidos de alta intensidad estimulan el colágeno y tensan la piel en cara y cuerpo.</p>
+              <a href="#contacto" class="link-arrow">Solicitar información →</a>
+            </div>
+          </article>
+
+          <article class="tratamiento-card" data-aos>
+            <div class="tratamiento-img-wrap">
+              <img src="imagenes/tratamiento-facial.png" alt="Tratamientos faciales" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800';">
+            </div>
+            <div class="tratamiento-content">
+              <h3>Tratamientos faciales</h3>
+              <p>Hydrafacial, radiofrecuencia, microdermoabrasión, peelings y tratamientos antiage personalizados.</p>
+              <a href="#contacto" class="link-arrow">Solicitar información →</a>
+            </div>
+          </article>
+          <article class="tratamiento-card" data-aos>
+            <div class="tratamiento-img-wrap">
+              <img src="imagenes/tratamiento-laser.png" alt="Láser corporal y depilación" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800';">
+            </div>
+            <div class="tratamiento-content">
+              <h3>Láser corporal y depilación</h3>
+              <p>Depilación láser definitiva, tratamiento de manchas, cicatrices y rejuvenecimiento cutáneo con láser.</p>
+              <a href="#contacto" class="link-arrow">Solicitar información →</a>
+            </div>
+          </article>
+          <article class="tratamiento-card" data-aos>
+            <div class="tratamiento-img-wrap">
+              <img src="imagenes/tratamiento-corporal.png" alt="Tratamientos corporales" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800';">
+            </div>
+            <div class="tratamiento-content">
+              <h3>Tratamientos corporales</h3>
+              <p>Cavidad, criolipólisis, presoterapia, masajes reductores y tratamientos para celulitis y grasa localizada.</p>
+              <a href="#contacto" class="link-arrow">Solicitar información →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos: enganchivo, con destacados -->
+    <section class="section productos productos-preview" id="productos-preview">
+      <div class="container">
+        <p class="productos-preview-badge">Tienda</p>
+        <h2 class="section-title">Los productos que usamos en cabina</h2>
+        <p class="section-subtitle productos-preview-sub">Profesionales, probados y recomendados por nosotras. Llévatelos a casa y mantén los resultados.</p>
+        <div class="productos-destacados" id="productos-destacados">
+          <!-- Se rellenan con JS (3 productos destacados) -->
+        </div>
+        <p class="productos-preview-cta">
+          <a href="productos.html" class="btn btn-primary btn-cta-productos">Ver todos los productos</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Instalaciones / Galería -->
+    <section class="section instalaciones" id="instalaciones">
+      <div class="container">
+        <h2 class="section-title">Nuestras instalaciones</h2>
+        <p class="section-subtitle">Un espacio diseñado para tu comodidad y relax.</p>
+        <div class="galeria-grid">
+          <div class="galeria-item" style="background-image: url('imagenes/galeria-1.png');"></div>
+          <div class="galeria-item" style="background-image: url('imagenes/galeria-2.png');"></div>
+          <div class="galeria-item" style="background-image: url('imagenes/galeria-3.png');"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section class="section sobre" id="sobre-nosotros">
+      <div class="container">
+        <div class="sobre-grid">
+          <div class="sobre-text">
+            <h2 class="section-title">Sobre nosotros</h2>
+            <p>Somos un centro de estética y bienestar donde combinamos la última tecnología en tratamientos faciales y corporales con un trato cercano y profesional.</p>
+            <p>Nuestro equipo está formado por especialistas en estética, fisioterapia y técnicas no invasivas para ofrecerte los mejores resultados de forma segura.</p>
+            <ul class="sobre-list">
+              <li>Profesionales titulados y en formación continua</li>
+              <li>Equipamiento de última generación</li>
+              <li>Protocolos personalizados según tu piel y objetivos</li>
+              <li>Ambiente relajado y discreto</li>
+            </ul>
+          </div>
+          <div class="sobre-img" style="background-image: url('imagenes/sobre-nosotros.png');"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section contacto" id="contacto">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">Reserva tu cita o solicita información sin compromiso.</p>
+        <div class="contacto-grid">
+          <div class="contacto-form-wrap">
+            <form class="contacto-form" id="contacto-form">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 612 345 678">
+              </div>
+              <div class="form-group">
+                <label for="tratamiento">Tratamiento de interés</label>
+                <select id="tratamiento" name="tratamiento">
+                  <option value="">Selecciona uno</option>
+                  <option value="hollywood">Mascarilla Hollywood</option>
+                  <option value="hifu">HIFU</option>
+                  <option value="facial">Tratamientos faciales</option>
+                  <option value="laser">Láser / Depilación</option>
+                  <option value="corporal">Tratamientos corporales</option>
+                  <option value="productos">Productos a la venta</option>
+                  <option value="otro">Otro / Consulta general</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos qué necesitas..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+            </form>
+          </div>
+          <div class="contacto-canales">
+            <div class="canal-card">
+              <div class="canal-icon">📞</div>
+              <h3>Llámanos</h3>
+              <p><a href="tel:+34690155560">690 155 560</a></p>
+              <p class="canal-horario">De lunes a viernes de 9:00 a 21:00</p>
+            </div>
+            <div class="canal-card">
+              <div class="canal-icon">✉️</div>
+              <h3>Email</h3>
+              <p><a href="mailto:centrocapistranoinfo@gmail.com">centrocapistranoinfo@gmail.com</a></p>
+              <p class="canal-horario">Respuesta en menos de 24 h</p>
+            </div>
+            <div class="canal-card canal-whatsapp">
+              <div class="canal-icon">💬</div>
+              <h3>WhatsApp</h3>
+              <p><a href="https://wa.me/34690155560" target="_blank" rel="noopener">Enviar mensaje</a></p>
+              <p class="canal-horario">Respuesta rápida para citas</p>
+            </div>
+            <div class="canal-card">
+              <div class="canal-icon">📍</div>
+              <h3>Dirección</h3>
+              <p>Rúa de Zamora, 77 Bajo B<br>36203 Vigo (Pontevedra)</p>
+              <p class="canal-horario"><a href="https://www.google.com/maps/search/R%C3%BAa+de+Zamora+77+Vigo" target="_blank" rel="noopener">Ver en Google Maps</a></p>
+            </div>
+            <div class="canal-card canal-instagram">
+              <div class="canal-icon">📷</div>
+              <h3>Instagram</h3>
+              <p><a href="https://www.instagram.com/centro_capistrano/" target="_blank" rel="noopener noreferrer">@centro_capistrano</a></p>
+              <p class="canal-horario">Síguenos y descubre nuestros tratamientos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Asistente / Agente de información -->
+  <div class="agent-wrap" id="agent-wrap">
+    <div class="agent-panel" id="agent-panel">
+      <div class="agent-header">
+        <h3>Asistente Capistrano</h3>
+        <p>Resuelvo dudas sobre tratamientos, horarios, precios y citas</p>
+        <button type="button" class="agent-close" id="agent-close" aria-label="Cerrar">×</button>
+      </div>
+      <div class="agent-messages" id="agent-messages">
+        <div class="agent-msg agent-bot">
+          <p>Hola 👋 Soy el asistente de Capistrano Estética Láser. Puedo ayudarte con horarios, ubicación, tratamientos, precios, primera visita o reservas. ¿Qué te gustaría saber?</p>
+        </div>
+      </div>
+      <div class="agent-quick" id="agent-quick-main">
+        <button type="button" class="agent-quick-btn" data-question="¿Cuál es el horario?">Horario</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Dónde estáis?">Ubicación</button>
+        <button type="button" class="agent-quick-btn" data-question="Quiero reservar cita">Reservar</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Qué tratamientos tenéis?">Tratamientos</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Cuánto cuesta?">Precios</button>
+        <button type="button" class="agent-quick-btn" data-question="Es mi primera vez, ¿qué debo saber?">Primera visita</button>
+      </div>
+      <div class="agent-suggestions" id="agent-suggestions"></div>
+      <div class="agent-input-wrap">
+        <input type="text" class="agent-input" id="agent-input" placeholder="Escribe tu pregunta..." maxlength="200">
+        <button type="button" class="agent-send" id="agent-send" aria-label="Enviar">→</button>
+      </div>
+    </div>
+    <button type="button" class="agent-toggle" id="agent-toggle" aria-label="Abrir asistente">
+      <span class="agent-toggle-icon">◆</span>
+      <span class="agent-toggle-text">¿Necesitas ayuda?</span>
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="index.html" class="footer-logo">
+          <img src="imagenes/logo-capistrano.png" alt="Capistrano Estética Láser" class="footer-logo-img">
+        </a>
+        <p>© <span id="year"></span> Capistrano Estética Láser. Rúa de Zamora, 77 Bajo B — 36203 Vigo (Pontevedra).</p>
+        <p class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="#tratamientos">Tratamientos</a>
+          <a href="productos.html">Productos</a>
+          <a href="#contacto">Contacto</a>
+        </p>
+        <p class="footer-social">
+          <span class="footer-social-label">Síguenos:</span>
+          <a href="https://www.instagram.com/centro_capistrano/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">@centro_capistrano</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal detalle producto -->
+  <div class="producto-modal-overlay" id="producto-modal-overlay" aria-hidden="true">
+    <div class="producto-modal" id="producto-modal" role="dialog" aria-labelledby="producto-modal-title">
+      <button type="button" class="producto-modal-close" id="producto-modal-close" aria-label="Cerrar">×</button>
+      <div class="producto-modal-inner">
+        <div class="producto-modal-img-wrap" id="producto-modal-img"></div>
+        <div class="producto-modal-body">
+          <h2 class="producto-modal-title" id="producto-modal-title"></h2>
+          <p class="producto-modal-precio" id="producto-modal-precio"></p>
+          <p class="producto-modal-cantidad" id="producto-modal-cantidad" style="display:none;"></p>
+          <p class="producto-modal-resumen" id="producto-modal-resumen"></p>
+          <div class="producto-modal-desc-wrap">
+            <p class="producto-modal-desc" id="producto-modal-desc"></p>
+            <button type="button" class="link-arrow producto-modal-mas" id="producto-modal-mas">Mostrar más</button>
+          </div>
+          <div class="producto-modal-actions">
+            <label class="producto-modal-qty-label">Cantidad:</label>
+            <input type="number" class="producto-modal-qty" id="producto-modal-qty" min="1" max="99" value="1">
+            <button type="button" class="btn btn-primary producto-modal-add" id="producto-modal-add">Añadir al carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrito lateral -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compra">
+    <div class="cart-drawer-header">
+      <h3>Tu carrito</h3>
+      <button type="button" class="cart-drawer-close" id="cart-drawer-close" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-drawer-body">
+      <div class="cart-drawer-empty" id="cart-drawer-empty">
+        <p>Tu carrito está vacío.</p>
+        <a href="productos.html" class="btn btn-outline">Ver productos</a>
+      </div>
+      <ul class="cart-drawer-list" id="cart-drawer-list"></ul>
+    </div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer">
+      <div class="cart-drawer-total">
+        <span>Total:</span>
+        <strong id="cart-drawer-total">0,00 €</strong>
+      </div>
+      <p class="cart-drawer-iva">Todos los precios incluyen IVA.</p>
+      <button type="button" class="btn btn-primary btn-block" id="cart-drawer-checkout">Ir al pago</button>
+    </div>
+  </aside>
+
+  <!-- Checkout (flujo completo) -->
+  <div class="checkout-overlay" id="checkout-overlay" aria-hidden="true">
+    <div class="checkout-panel" id="checkout-panel">
+      <div class="checkout-header">
+        <h2>Finalizar compra</h2>
+        <button type="button" class="checkout-close" id="checkout-close" aria-label="Cerrar">×</button>
+        <div class="checkout-steps" id="checkout-steps">
+          <span class="checkout-step active" data-step="1">Carrito</span>
+          <span class="checkout-step" data-step="2">Envío</span>
+          <span class="checkout-step" data-step="3">Pago</span>
+          <span class="checkout-step" data-step="4">Confirmación</span>
+        </div>
+      </div>
+      <div class="checkout-body">
+        <!-- Paso 1: Resumen carrito -->
+        <div class="checkout-step-content" id="checkout-step-1">
+          <div class="checkout-cart-list" id="checkout-cart-list"></div>
+          <div class="checkout-cart-total"><span>Total:</span> <strong id="checkout-cart-total">0,00 €</strong></div>
+          <p class="checkout-iva-note">Todos los precios incluyen IVA.</p>
+          <button type="button" class="btn btn-primary" id="checkout-to-shipping">Continuar a envío</button>
+        </div>
+        <!-- Paso 2: Datos de envío -->
+        <div class="checkout-step-content" id="checkout-step-2" hidden>
+          <form class="checkout-form" id="checkout-shipping-form">
+            <div class="form-group">
+              <label for="co-nombre">Nombre y apellidos *</label>
+              <input type="text" id="co-nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="co-email">Email *</label>
+              <input type="email" id="co-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="co-telefono">Teléfono *</label>
+              <input type="tel" id="co-telefono" name="telefono" required>
+            </div>
+            <div class="form-group">
+              <label for="co-direccion">Dirección *</label>
+              <input type="text" id="co-direccion" name="direccion" required placeholder="Calle, número, piso">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="co-cp">Código postal *</label>
+                <input type="text" id="co-cp" name="cp" required pattern="[0-9]{5}">
+              </div>
+              <div class="form-group">
+                <label for="co-ciudad">Ciudad *</label>
+                <input type="text" id="co-ciudad" name="ciudad" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-comentarios">Comentarios (opcional)</label>
+              <textarea id="co-comentarios" name="comentarios" rows="2" placeholder="Instrucciones de entrega, etc."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Continuar a pago</button>
+          </form>
+        </div>
+        <!-- Paso 3: Pago -->
+        <div class="checkout-step-content" id="checkout-step-3" hidden>
+          <p class="checkout-payment-info">Pago seguro con tarjeta a través de Stripe. Serás redirigido a la página de pago de Stripe para completar la compra.</p>
+          <div class="checkout-payment-methods">
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="tarjeta" checked> Tarjeta de crédito/débito (Stripe)</label>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="paypal"> PayPal (próximamente)</label>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="transferencia"> Transferencia (próximamente)</label>
+          </div>
+          <div class="checkout-payment-summary" id="checkout-payment-summary"></div>
+          <button type="button" class="btn btn-primary" id="checkout-to-confirm">Pagar ahora</button>
+        </div>
+        <!-- Paso 4: Confirmación -->
+        <div class="checkout-step-content" id="checkout-step-4" hidden>
+          <div class="checkout-confirm" id="checkout-confirm">
+            <div class="checkout-confirm-icon">✓</div>
+            <h3>Pedido realizado</h3>
+            <p>Gracias por tu compra. Te hemos enviado un email de confirmación a <strong id="checkout-confirm-email"></strong>.</p>
+            <p>Número de pedido: <strong id="checkout-confirm-id"></strong></p>
+            <p class="checkout-confirm-note">En un entorno real aquí se procesaría el pago y se enviaría el pedido. Para consultas: centrocapistranoinfo@gmail.com o 690 155 560.</p>
+            <button type="button" class="btn btn-primary" id="checkout-confirm-close">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="productos-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

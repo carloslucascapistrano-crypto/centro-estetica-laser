@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Productos de estética y cuidado que utilizamos en Capistrano. Compra en centro. Vigo.">
+  <title>Productos | Capistrano Estética Láser — Vigo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="imagenes/logo-capistrano.png" alt="Capistrano Estética Láser" class="nav-logo-img">
+        <span class="nav-logo-text">Capistrano Estética Láser</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#tratamientos">Tratamientos</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="index.html#instalaciones">Instalaciones</a></li>
+        <li><a href="index.html#sobre-nosotros">Sobre nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li class="nav-cart-li">
+          <button type="button" class="nav-cart-btn" id="nav-cart-btn" aria-label="Ver carrito">
+            <span class="nav-cart-icon">🛒</span>
+            <span class="nav-cart-count" id="nav-cart-count">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-subpagina">
+    <section class="section productos" id="productos">
+      <div class="container">
+        <h1 class="section-title">Productos</h1>
+        <p class="section-subtitle">Complementa tus tratamientos con los productos que utilizamos y recomendamos en centro.</p>
+        <div class="productos-ventana">
+          <div class="productos-grid" id="productos-grid">
+            <!-- Las tarjetas se generan con JavaScript desde productos-data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="agent-wrap" id="agent-wrap">
+    <div class="agent-panel" id="agent-panel">
+      <div class="agent-header">
+        <h3>Asistente Capistrano</h3>
+        <p>Resuelvo dudas sobre tratamientos, horarios, precios y citas</p>
+        <button type="button" class="agent-close" id="agent-close" aria-label="Cerrar">×</button>
+      </div>
+      <div class="agent-messages" id="agent-messages">
+        <div class="agent-msg agent-bot">
+          <p>Hola 👋 Soy el asistente de Capistrano Estética Láser. Puedo ayudarte con horarios, ubicación, tratamientos, precios, primera visita o reservas. ¿Qué te gustaría saber?</p>
+        </div>
+      </div>
+      <div class="agent-quick" id="agent-quick-main">
+        <button type="button" class="agent-quick-btn" data-question="¿Cuál es el horario?">Horario</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Dónde estáis?">Ubicación</button>
+        <button type="button" class="agent-quick-btn" data-question="Quiero reservar cita">Reservar</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Qué tratamientos tenéis?">Tratamientos</button>
+        <button type="button" class="agent-quick-btn" data-question="¿Cuánto cuesta?">Precios</button>
+        <button type="button" class="agent-quick-btn" data-question="Es mi primera vez, ¿qué debo saber?">Primera visita</button>
+      </div>
+      <div class="agent-suggestions" id="agent-suggestions"></div>
+      <div class="agent-input-wrap">
+        <input type="text" class="agent-input" id="agent-input" placeholder="Escribe tu pregunta..." maxlength="200">
+        <button type="button" class="agent-send" id="agent-send" aria-label="Enviar">→</button>
+      </div>
+    </div>
+    <button type="button" class="agent-toggle" id="agent-toggle" aria-label="Abrir asistente">
+      <span class="agent-toggle-icon">◆</span>
+      <span class="agent-toggle-text">¿Necesitas ayuda?</span>
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="index.html" class="footer-logo">
+          <img src="imagenes/logo-capistrano.png" alt="Capistrano Estética Láser" class="footer-logo-img">
+        </a>
+        <p>© <span id="year"></span> Capistrano Estética Láser. Rúa de Zamora, 77 Bajo B — 36203 Vigo (Pontevedra).</p>
+        <p class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="index.html#tratamientos">Tratamientos</a>
+          <a href="productos.html">Productos</a>
+          <a href="index.html#contacto">Contacto</a>
+        </p>
+        <p class="footer-social">
+          <span class="footer-social-label">Síguenos:</span>
+          <a href="https://www.instagram.com/centro_capistrano/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">@centro_capistrano</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal detalle producto -->
+  <div class="producto-modal-overlay" id="producto-modal-overlay" aria-hidden="true">
+    <div class="producto-modal" id="producto-modal" role="dialog" aria-labelledby="producto-modal-title">
+      <button type="button" class="producto-modal-close" id="producto-modal-close" aria-label="Cerrar">×</button>
+      <div class="producto-modal-inner">
+        <div class="producto-modal-img-wrap" id="producto-modal-img"></div>
+        <div class="producto-modal-body">
+          <h2 class="producto-modal-title" id="producto-modal-title"></h2>
+          <p class="producto-modal-precio" id="producto-modal-precio"></p>
+          <p class="producto-modal-cantidad" id="producto-modal-cantidad" style="display:none;"></p>
+          <p class="producto-modal-resumen" id="producto-modal-resumen"></p>
+          <div class="producto-modal-desc-wrap">
+            <p class="producto-modal-desc" id="producto-modal-desc"></p>
+            <button type="button" class="link-arrow producto-modal-mas" id="producto-modal-mas">Mostrar más</button>
+          </div>
+          <div class="producto-modal-actions">
+            <label class="producto-modal-qty-label">Cantidad:</label>
+            <input type="number" class="producto-modal-qty" id="producto-modal-qty" min="1" max="99" value="1">
+            <button type="button" class="btn btn-primary producto-modal-add" id="producto-modal-add">Añadir al carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrito lateral -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compra">
+    <div class="cart-drawer-header">
+      <h3>Tu carrito</h3>
+      <button type="button" class="cart-drawer-close" id="cart-drawer-close" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-drawer-body">
+      <div class="cart-drawer-empty" id="cart-drawer-empty">
+        <p>Tu carrito está vacío.</p>
+        <a href="productos.html" class="btn btn-outline">Ver productos</a>
+      </div>
+      <ul class="cart-drawer-list" id="cart-drawer-list"></ul>
+    </div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer">
+      <div class="cart-drawer-total">
+        <span>Total:</span>
+        <strong id="cart-drawer-total">0,00 €</strong>
+      </div>
+      <p class="cart-drawer-iva">Todos los precios incluyen IVA.</p>
+      <button type="button" class="btn btn-primary btn-block" id="cart-drawer-checkout">Ir al pago</button>
+    </div>
+  </aside>
+
+  <!-- Checkout -->
+  <div class="checkout-overlay" id="checkout-overlay" aria-hidden="true">
+    <div class="checkout-panel" id="checkout-panel">
+      <div class="checkout-header">
+        <h2>Finalizar compra</h2>
+        <button type="button" class="checkout-close" id="checkout-close" aria-label="Cerrar">×</button>
+        <div class="checkout-steps" id="checkout-steps">
+          <span class="checkout-step active" data-step="1">Carrito</span>
+          <span class="checkout-step" data-step="2">Envío</span>
+          <span class="checkout-step" data-step="3">Pago</span>
+          <span class="checkout-step" data-step="4">Confirmación</span>
+        </div>
+      </div>
+      <div class="checkout-body">
+        <div class="checkout-step-content" id="checkout-step-1">
+          <div class="checkout-cart-list" id="checkout-cart-list"></div>
+          <div class="checkout-cart-total"><span>Total:</span> <strong id="checkout-cart-total">0,00 €</strong></div>
+          <p class="checkout-iva-note">Todos los precios incluyen IVA.</p>
+          <button type="button" class="btn btn-primary" id="checkout-to-shipping">Continuar a envío</button>
+        </div>
+        <div class="checkout-step-content" id="checkout-step-2" hidden>
+          <form class="checkout-form" id="checkout-shipping-form">
+            <div class="form-group">
+              <label for="co-nombre">Nombre y apellidos *</label>
+              <input type="text" id="co-nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="co-email">Email *</label>
+              <input type="email" id="co-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="co-telefono">Teléfono *</label>
+              <input type="tel" id="co-telefono" name="telefono" required>
+            </div>
+            <div class="form-group">
+              <label for="co-direccion">Dirección *</label>
+              <input type="text" id="co-direccion" name="direccion" required placeholder="Calle, número, piso">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="co-cp">Código postal *</label>
+                <input type="text" id="co-cp" name="cp" required pattern="[0-9]{5}">
+              </div>
+              <div class="form-group">
+                <label for="co-ciudad">Ciudad *</label>
+                <input type="text" id="co-ciudad" name="ciudad" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-comentarios">Comentarios (opcional)</label>
+              <textarea id="co-comentarios" name="comentarios" rows="2" placeholder="Instrucciones de entrega, etc."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Continuar a pago</button>
+          </form>
+        </div>
+        <div class="checkout-step-content" id="checkout-step-3" hidden>
+          <p class="checkout-payment-info">Pago seguro con tarjeta a través de Stripe. Serás redirigido a la página de pago de Stripe para completar la compra.</p>
+          <div class="checkout-payment-methods">
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="tarjeta" checked> Tarjeta de crédito/débito (Stripe)</label>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="paypal"> PayPal (próximamente)</label>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="transferencia"> Transferencia (próximamente)</label>
+          </div>
+          <div class="checkout-payment-summary" id="checkout-payment-summary"></div>
+          <button type="button" class="btn btn-primary" id="checkout-to-confirm">Pagar ahora</button>
+        </div>
+        <div class="checkout-step-content" id="checkout-step-4" hidden>
+          <div class="checkout-confirm" id="checkout-confirm">
+            <div class="checkout-confirm-icon">✓</div>
+            <h3>Pedido realizado</h3>
+            <p>Gracias por tu compra. Te hemos enviado un email de confirmación a <strong id="checkout-confirm-email"></strong>.</p>
+            <p>Número de pedido: <strong id="checkout-confirm-id"></strong></p>
+            <p class="checkout-confirm-note">En un entorno real aquí se procesaría el pago y se enviaría el pedido. Para consultas: centrocapistranoinfo@gmail.com o 690 155 560.</p>
+            <button type="button" class="btn btn-primary" id="checkout-confirm-close">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="productos-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

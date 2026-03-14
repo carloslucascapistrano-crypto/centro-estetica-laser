@@ -1,0 +1,9 @@
+{
+  "name": "centro-estetica-laser",
+  "version": "1.0.0",
+  "description": "Web y tienda Capistrano Estética Láser",
+  "private": true,
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}

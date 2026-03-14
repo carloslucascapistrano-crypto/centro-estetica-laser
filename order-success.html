@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pedido realizado | Capistrano Estética Láser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0;600;1,400&family=Outfit:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .order-success-page { min-height: 70vh; display: flex; align-items: center; justify-content: center; padding: 2rem; text-align: center; }
+    .order-success-box { max-width: 480px; }
+    .order-success-box h1 { font-family: var(--font-future); font-size: 1.75rem; margin-bottom: 1rem; color: var(--color-text); }
+    .order-success-box p { color: var(--color-text-muted); margin-bottom: 1rem; line-height: 1.6; }
+    .order-success-box .btn { margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="imagenes/logo-capistrano.png" alt="Capistrano Estética Láser" class="nav-logo-img">
+        <span class="nav-logo-text">Capistrano Estética Láser</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="order-success-page">
+    <div class="order-success-box">
+      <div class="checkout-confirm-icon" style="margin: 0 auto 1rem;">✓</div>
+      <h1>Pedido realizado</h1>
+      <p>Gracias por tu compra. El pago se ha procesado correctamente.</p>
+      <p>Recibirás un email de confirmación en la dirección que indicaste. Si tienes cualquier duda, escríbenos a <a href="mailto:centrocapistranoinfo@gmail.com" class="link-arrow">centrocapistranoinfo@gmail.com</a> o llámanos al 690 155 560.</p>
+      <a href="productos.html" class="btn btn-primary">Seguir comprando</a>
+      <a href="index.html" class="btn btn-outline" style="margin-left: 0.5rem;">Volver al inicio</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('session_id')) {
+        try { localStorage.removeItem('capistrano_cart'); } catch (e) {}
+      }
+    })();
+  </script>
+</body>
+</html>

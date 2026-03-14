@@ -1,0 +1,9 @@
+# Centro Estética Láser - Netlify
+# Sube esta carpeta a Netlify (drag & drop o Git) y configura STRIPE_SECRET_KEY en Site settings > Environment variables.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
